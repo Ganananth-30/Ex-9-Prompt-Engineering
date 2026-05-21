@@ -1,5 +1,6 @@
 # Ex. No. 9 – Exploration of Prompting Techniques for Video Generation  
 # Date : 21.05.2026
+# Name : H GANANANTH
 # Reg. No: 212225230070
 
 ## Aim  
